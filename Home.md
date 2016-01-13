@@ -7,9 +7,8 @@
 4. Now, Figures Mocap should be on your Home screen along with every other app you've installed.
 
 ## Using the fingers mocap webapp
-1.when you open "Figures Mocap" webapp, move the circles to where you feel comfortable.
-2. Press the "Start Recording" button to capture your fingers motion.
-The key will start showing the time in seconds.
+1. when you open "Figures Mocap" webapp, move the circles to where you feel comfortable.
+2. Press the "Start Recording" button to capture your fingers motion. The key will start showing the time in seconds.
 3. Move the circles with all of your fingers.
 4. To stop the recording, press the same key.
 5. To save the recording, you can send it to yourself using the "Send Animation" link on the top right side of the screen.
