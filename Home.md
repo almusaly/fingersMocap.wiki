@@ -1,5 +1,6 @@
 # Documentation
-
+You can visit the following page to see the documentation with pictures:
+[Documentation with pictures](http://people.oregonstate.edu/~almusali/fm/documentation/index.html)
 ## Adding Figures Mocap webapp
 1. when you visit the page with iPad, press the "Share" button.
 2. Choose "Add to Home Screen".
